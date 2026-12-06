@@ -1,0 +1,9 @@
+{
+  "parameter": "env_cfg.reward_config.scales.box_target",
+  "baseline": 8.0,
+  "value": 0.0,
+  "expected_training_mean_reward": "lower than baseline because transfer reward is removed",
+  "expected_SR": "lower than baseline, possibly near zero",
+  "reason": "gripper_box rewards approaching the cube but no longer explicitly rewards delivering the cube to the target",
+  "recorded_before_training": true
+}

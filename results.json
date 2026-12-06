@@ -1,0 +1,133 @@
+[
+  {
+    "name": "baseline",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "seed": 1,
+    "reward_override": {},
+    "training_mean_reward": 1318.07,
+    "training_seconds": 1859,
+    "subprocess_seconds": 1957.9200551509857,
+    "successes": 10,
+    "grasps": 10,
+    "video": "logs/baseline/video.mp4",
+    "command": [
+      "/usr/bin/python3",
+      "train.py",
+      "--exp_name",
+      "baseline",
+      "--num_envs",
+      "4096",
+      "--max_iters",
+      "1001",
+      "--seed",
+      "1"
+    ]
+  },
+  {
+    "name": "max_iters_500",
+    "num_envs": 4096,
+    "max_iters": 500,
+    "seed": 1,
+    "reward_override": {},
+    "training_mean_reward": 1154.9,
+    "training_seconds": 854,
+    "subprocess_seconds": 875.4424114227295,
+    "successes": 8,
+    "grasps": 10,
+    "video": "logs/max_iters_500/video.mp4",
+    "command": [
+      "/usr/bin/python3",
+      "train.py",
+      "--exp_name",
+      "max_iters_500",
+      "--num_envs",
+      "4096",
+      "--max_iters",
+      "500",
+      "--seed",
+      "1"
+    ]
+  },
+  {
+    "name": "box_target_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "seed": 1,
+    "reward_override": {
+      "box_target": 40.0
+    },
+    "training_mean_reward": 4568.62,
+    "training_seconds": 1763,
+    "subprocess_seconds": 1784.8400497436523,
+    "successes": 10,
+    "grasps": 10,
+    "video": "logs/box_target_strong/video.mp4",
+    "command": [
+      "/usr/bin/python3",
+      "train.py",
+      "--exp_name",
+      "box_target_strong",
+      "--num_envs",
+      "4096",
+      "--max_iters",
+      "1001",
+      "--seed",
+      "1"
+    ]
+  },
+  {
+    "name": "qpos_strong",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "seed": 1,
+    "reward_override": {
+      "robot_target_qpos": 30.0
+    },
+    "training_mean_reward": 4537.75,
+    "training_seconds": 1461,
+    "subprocess_seconds": 1483.435020685196,
+    "successes": 0,
+    "grasps": 0,
+    "video": "logs/qpos_strong/video.mp4",
+    "command": [
+      "/usr/bin/python3",
+      "train.py",
+      "--exp_name",
+      "qpos_strong",
+      "--num_envs",
+      "4096",
+      "--max_iters",
+      "1001",
+      "--seed",
+      "1"
+    ]
+  },
+  {
+    "name": "box_target_zero",
+    "num_envs": 4096,
+    "max_iters": 1001,
+    "seed": 1,
+    "reward_override": {
+      "box_target": 0.0
+    },
+    "training_mean_reward": 604.8,
+    "training_seconds": 1827,
+    "subprocess_seconds": 1849.9351387023926,
+    "successes": 0,
+    "grasps": 0,
+    "video": "logs/box_target_zero/video.mp4",
+    "command": [
+      "/usr/bin/python3",
+      "train.py",
+      "--exp_name",
+      "box_target_zero",
+      "--num_envs",
+      "4096",
+      "--max_iters",
+      "1001",
+      "--seed",
+      "1"
+    ]
+  }
+]

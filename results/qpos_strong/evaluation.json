@@ -1,0 +1,91 @@
+{
+  "checkpoint": "logs/qpos_strong/model_1000.pt",
+  "episodes": [
+    {
+      "episode": 1,
+      "seed": 42,
+      "reward": 107.05311596393585,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.22826175321617378
+    },
+    {
+      "episode": 2,
+      "seed": 43,
+      "reward": 106.21282070875168,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.3869085499924649
+    },
+    {
+      "episode": 3,
+      "seed": 44,
+      "reward": 109.87745755910873,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.42474300710502405
+    },
+    {
+      "episode": 4,
+      "seed": 45,
+      "reward": 109.6365053653717,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.3733172400820055
+    },
+    {
+      "episode": 5,
+      "seed": 46,
+      "reward": 100.8769149184227,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.3968711798297566
+    },
+    {
+      "episode": 6,
+      "seed": 47,
+      "reward": 107.77576196193695,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.2983377979393022
+    },
+    {
+      "episode": 7,
+      "seed": 48,
+      "reward": 105.05875194072723,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.3632558567469821
+    },
+    {
+      "episode": 8,
+      "seed": 49,
+      "reward": 108.63090872764587,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.4356445953108154
+    },
+    {
+      "episode": 9,
+      "seed": 50,
+      "reward": 113.1212774515152,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.38867219570528566
+    },
+    {
+      "episode": 10,
+      "seed": 51,
+      "reward": 100.58283978700638,
+      "grasped": false,
+      "success": false,
+      "final_error_m": 0.383556303692311
+    }
+  ],
+  "successes": 0,
+  "grasps": 0,
+  "mean_inference_reward": 106.88263543844224,
+  "success_threshold_m": 0.05,
+  "grasp_threshold_m": 0.2,
+  "evaluation_reward": "default PandaPickCube reward for every policy"
+}
